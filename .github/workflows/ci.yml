@@ -24,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # PHPUnit 12 needs PHP 8.3; 8.1 and 8.2 are covered by the syntax job.
+        # PHPUnit 12 needs PHP 8.3 and 13 needs 8.4 (composer picks the newest each PHP allows); 8.1 and 8.2 are covered by the syntax job.
         php: ['8.3', '8.4']
     steps:
       # Actions are pinned to commit hashes, so a moved tag cannot change what runs here.
